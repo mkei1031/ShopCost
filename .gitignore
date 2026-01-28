@@ -1,0 +1,3 @@
+secret_key.json
+.streamlit/
+__pycache__/
